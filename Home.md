@@ -8,5 +8,11 @@ Color and Image Selector for Ionic
 4. Pay attention to the syntax while updating varibles in home.scss. The colors and image are stored as SCSS list datatype.
 5. You need to modify setImage and setColor methods in home.ts to use the selected values.
 
+[[images/ion_select_for_color_and_images.PNG]]
+
+[[images/ion_select_for_images.PNG]]
+
+[[images/ion_select_for_color.PNG]]
+
 
  
