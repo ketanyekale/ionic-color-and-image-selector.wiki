@@ -14,5 +14,7 @@ Color and Image Selector for Ionic
 
 [[images/ion_select_for_color.PNG]]
 
+[[images/ion_select_for_image_with_label.PNG]]
+
 
  
